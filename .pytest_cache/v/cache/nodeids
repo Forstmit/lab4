@@ -1,0 +1,17 @@
+[
+  "tests/test_core.py::test_benchmark_results_match",
+  "tests/test_core.py::test_common_even_coins",
+  "tests/test_core.py::test_common_even_coins_empty",
+  "tests/test_core.py::test_note_lists_reproducible",
+  "tests/test_core.py::test_note_lists_shape_and_values",
+  "tests/test_core.py::test_parallel_matches_sequential",
+  "tests/test_core.py::test_parse_int_list",
+  "tests/test_core.py::test_parse_int_list_invalid[  ]",
+  "tests/test_core.py::test_parse_int_list_invalid[1 two 3]",
+  "tests/test_core.py::test_parse_int_list_invalid[]",
+  "tests/test_core.py::test_rectangle_area_count_and_ranges",
+  "tests/test_core.py::test_rectangle_generator_is_reproducible",
+  "tests/test_core.py::test_rectangle_invalid_count[-1]",
+  "tests/test_core.py::test_rectangle_invalid_count[1.5]",
+  "tests/test_core.py::test_rectangle_invalid_count[True]"
+]
